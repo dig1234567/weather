@@ -1,0 +1,65 @@
+/* CSS設定*/
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e3f2fd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* 天氣卡片 */
+.weather-card {
+  background-color: white;
+  padding: 24px;
+  width: 300px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 標題 */
+.weather-card h1 {
+  margin-bottom: 20px;
+}
+
+/* 輸入框 */
+.city-input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* 按鈕 */
+.search-btn {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.search-btn:hover {
+  background-color: #1976d2;
+}
+
+/* 天氣結果 */
+/* .weather-result {
+  margin-top: 20px;
+} */
+
+.temperature {
+  font-size: 32px;
+  font-weight: bold;
+}

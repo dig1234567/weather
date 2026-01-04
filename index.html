@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>天氣查詢</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="weather-card">
+      <h1>🌤天氣查詢</h1>
+
+      <!--輸入城市-->
+      <input
+        type="text"
+        placeholder="請輸入城市 (例如:Taipei)"
+        class="city-input"
+      />
+
+      <!--查詢按鈕-->
+      <button class="search-btn">查詢天氣</button>
+
+      <p class="loading" style="display: none">查詢中...</p>
+      <!--顯示天氣結果-->
+      <div class="weather-result">
+        <p class="city-name">台北</p>
+        <p class="temperature">25°C</p>
+        <p class="description">晴朗</p>
+      </div>
+    </div>
+  </body>
+  <script src="app.js"></script>
+</html>
